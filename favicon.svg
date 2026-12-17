@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+
+  <metadata xmlns:fc="https://danielmroczek.github.io/favicon-creator">
+    <fc:iconFamily>tabler</fc:iconFamily>
+    <fc:iconName>exercise-ball</fc:iconName>
+    <fc:gradientStart>#26a69a</fc:gradientStart>
+    <fc:gradientEnd>#00796b</fc:gradientEnd>
+    <fc:iconColor>#ffffff</fc:iconColor>
+    <fc:iconSize>21</fc:iconSize>
+  </metadata>
+
+  <defs>
+    <linearGradient id="gradient" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop stop-color="#26a69a"/>
+      <stop offset="1" stop-color="#00796b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="32" height="32" rx="4" fill="url(#gradient)"/>
+
+  <path id="icon" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M26.5 16A10.4989 10.4989 0 0 1 16 26.5 10.4989 10.4989 0 0 1 5.5 16 10.4989 10.4989 0 0 1 16 5.5 10.4989 10.4989 0 0 1 26.5 16M23.1955 8.3532c-0.8556 4.9402-5.1612 8.6971-10.3454 8.6971a10.4691 10.4691 0 0 1-7.1966-2.852m20.6472-0.2452C24.0775 18.875 19.1258 22.2998 13.3747 22.2998a14.0886 14.0886 0 0 1-6.845-1.7594M7.2376 10.2122a7.3536 7.3536 0 0 0 11.7611-4.2769"/>
+
+</svg>
